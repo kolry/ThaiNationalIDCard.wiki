@@ -1,0 +1,1 @@
+compare type of smart card. 
